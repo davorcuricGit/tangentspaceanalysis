@@ -10,6 +10,7 @@ seaborn==0.13.2
 # Machine Learning & Modeling
 scikit-learn==1.4.2
 statsmodels==0.14.2
+pyriemann==0.11
 
 # Environment & Interactive Computing
 jupyterlab==4.2.1

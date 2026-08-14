@@ -10,7 +10,7 @@ Thumbs.db
 .env
 .env.local
 .env.*.local
-*tangentspace/
+*venv/
 
 # Dependency directories
 node_modules/
